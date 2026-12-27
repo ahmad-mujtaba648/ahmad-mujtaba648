@@ -3,7 +3,7 @@
 **CS Student @ UET Lahore**  
 Aspiring Cybersecurity & AI Engineer  
 
- Google Cybersecurity Certified | OPSWAT ICIP Certified  
+ Google Cybersecurity Certified | OPSWAT ICIP Certified    
 📍 Lahore, Pakistan  
 📧 mujtaba77007@gmail.com  
                                                                             
